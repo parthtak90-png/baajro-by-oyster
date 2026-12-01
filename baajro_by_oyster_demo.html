@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Baajro by Oyster — a rooftop dining experience overlooking Ana Sagar Lake, Ajmer.">
+<title>Baajro by Oyster | Rooftop Dining, Ajmer</title>
+<style>
+:root{--ink:#171914;--cream:#f5f0e6;--sand:#d9c7a2;--gold:#b58b4b;--muted:#6d6a60;--white:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit;text-decoration:none}.sans{font-family:Arial,Helvetica,sans-serif}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:rgba(23,25,20,.97);color:var(--cream);position:sticky;top:0;z-index:10}
+.brand{font-size:23px;letter-spacing:3px}.brand small{display:block;font:10px Arial;letter-spacing:4px;color:var(--sand);margin-top:4px}
+.navlinks{display:flex;gap:27px;font:12px Arial;letter-spacing:1.5px;text-transform:uppercase}.navlinks a:hover{color:var(--sand)}
+.menu-toggle{display:none;background:none;border:1px solid #88734f;color:white;padding:9px 12px}
+.hero{min-height:660px;display:flex;align-items:center;padding:90px 9%;color:white;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(13,17,14,.88),rgba(13,17,14,.48)),linear-gradient(135deg,#343d32 0%,#69725c 48%,#b5a17d 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 35%,rgba(233,205,148,.32),transparent 34%),linear-gradient(165deg,transparent 55%,rgba(12,25,26,.5) 56%,rgba(12,25,26,.15) 70%,transparent 71%);opacity:.9}
+.hero:after{content:"";position:absolute;right:-8%;bottom:-25%;width:70%;height:55%;border:1px solid rgba(245,240,230,.28);border-radius:50%;transform:rotate(-10deg);box-shadow:0 -18px 0 rgba(245,240,230,.05),0 -38px 0 rgba(245,240,230,.04)}
+.hero-content{position:relative;z-index:1;max-width:680px}.eyebrow{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:#e5c995}.hero h1{font-size:clamp(54px,8vw,104px);font-weight:400;line-height:.94;margin:22px 0}.hero p{font:15px/1.8 Arial;max-width:470px;color:#eee8dc}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:15px 23px;font:11px Arial;letter-spacing:1.7px;text-transform:uppercase;border:1px solid var(--sand);transition:.2s}.btn.primary{background:var(--gold);border-color:var(--gold);color:#171914}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+section{padding:90px 8%}.section-kicker{font:10px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h2{font-size:clamp(36px,5vw,58px);font-weight:400;margin:14px 0 22px}.intro{max-width:650px;color:var(--muted);font:15px/1.9 Arial}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.visual{min-height:430px;background:linear-gradient(150deg,#6f7965,#293c36 58%,#b59b70);position:relative;overflow:hidden}.visual:before{content:"";position:absolute;width:120%;height:50%;left:-10%;bottom:4%;border-radius:50%;border-top:2px solid rgba(255,255,255,.35);box-shadow:0 -18px 0 rgba(255,255,255,.05),0 -38px 0 rgba(255,255,255,.04)}.visual:after{content:"ANA SAGAR";position:absolute;bottom:28px;left:30px;color:rgba(255,255,255,.8);font:11px Arial;letter-spacing:5px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d9cfbc;margin-top:42px;border:1px solid #d9cfbc}.feature{background:var(--cream);padding:28px}.feature b{display:block;font-size:22px;font-weight:400;margin-bottom:10px}.feature span{font:12px/1.7 Arial;color:var(--muted)}
+.menu-section{background:#20251f;color:var(--cream)}.menu-section .section-kicker{color:#d7b779}.menu-section .intro{color:#c8c3b8}.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}.dish{padding:22px 0;border-bottom:1px solid #55594f;display:flex;justify-content:space-between;gap:18px}.dish h3{font-size:20px;font-weight:400;margin:0 0 7px}.dish p{font:12px/1.6 Arial;color:#bcb9ae;margin:0}.price{color:#d9bb81;font:14px Arial;white-space:nowrap}.note{font:11px/1.7 Arial;color:#aaa69a;margin-top:22px}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:12px;margin-top:35px}.tile{background:linear-gradient(135deg,#777d67,#2e443d);position:relative;overflow:hidden}.tile:nth-child(2){background:linear-gradient(135deg,#c1a779,#68523a)}.tile:nth-child(3){background:linear-gradient(135deg,#4c5a4c,#172923)}.tile:nth-child(4){background:linear-gradient(135deg,#9d8660,#514638)}.tile:nth-child(5){background:linear-gradient(135deg,#d0b98f,#656c56)}.tile:first-child{grid-row:span 2}.tile span{position:absolute;bottom:16px;left:18px;color:white;font:10px Arial;letter-spacing:2px;text-transform:uppercase;text-shadow:0 1px 5px #222}
+.visit{background:#e8dfce}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.details{font:14px/2 Arial;color:var(--muted)}.details strong{color:var(--ink)}.mapbox{min-height:300px;background:linear-gradient(145deg,#d0c5ac,#9da38a);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}.mapbox div{background:rgba(255,253,248,.9);padding:25px;max-width:300px}.mapbox p{font:12px/1.7 Arial;color:var(--muted)}
+footer{background:#171914;color:#d9d2c4;padding:40px 8%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footbrand{letter-spacing:3px;font-size:20px}.footnote{font:11px/1.7 Arial;color:#aaa69a;max-width:430px}
+@media(max-width:760px){nav{padding:0 5%;height:68px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#171914;padding:22px 7%;flex-direction:column}.navlinks.open{display:flex}.menu-toggle{display:block}.hero{min-height:610px;padding:75px 7%}.hero h1{font-size:62px}section{padding:68px 7%}.story,.visit-grid{grid-template-columns:1fr}.visual{min-height:300px;order:2}.features{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.tile:first-child{grid-row:span 2}.tile:last-child{grid-column:span 2}.visit-grid{gap:30px}footer{padding:35px 7%}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home">BAAJRO <small>BY OYSTER</small></a>
+  <div class="navlinks sans" id="navlinks"><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Find us</a></div>
+  <button class="menu-toggle sans" onclick="document.getElementById('navlinks').classList.toggle('open')">MENU</button>
+</nav>
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">A rooftop dining experience · Ajmer</div>
+    <h1>Flavours<br>with a view.</h1>
+    <p>Discover a thoughtful take on vegetarian dining, inspired by Rajasthan and set against the beauty of Ana Sagar Lake.</p>
+    <div class="actions"><a class="btn primary" href="#menu">Explore the menu</a><a class="btn" href="#visit">Plan your visit</a></div>
+  </div>
+</header>
+<section id="story">
+  <div class="story">
+    <div>
+      <div class="section-kicker">The Baajro experience</div>
+      <h2>Rooted in Rajasthan.<br>Made for the moment.</h2>
+      <p class="intro">A place to slow down, share a meal and take in the view. Baajro by Oyster brings a rooftop setting and vegetarian dining together in the heart of Ajmer.</p>
+      <div class="features">
+        <div class="feature"><b>01</b><span>Rajasthani-inspired flavours</span></div>
+        <div class="feature"><b>02</b><span>Rooftop dining atmosphere</span></div>
+        <div class="feature"><b>03</b><span>Moments by Ana Sagar</span></div>
+      </div>
+    </div>
+    <div class="visual" aria-label="Stylised lake-view illustration"></div>
+  </div>
+</section>
+<section class="menu-section" id="menu">
+  <div class="section-kicker">A taste of Baajro</div>
+  <h2>From our menu</h2>
+  <p class="intro">A few menu highlights to begin your experience. Please confirm current dishes and prices with the restaurant before publishing.</p>
+  <div class="menu-grid">
+    <div>
+      <div class="dish"><div><h3>Royal Rajasthani Thali</h3><p>A celebratory spread inspired by local flavours.</p></div><div class="price">₹599*</div></div>
+      <div class="dish"><div><h3>Dal Baati Churma Thali</h3><p>A classic Rajasthani favourite.</p></div><div class="price">₹599*</div></div>
+      <div class="dish"><div><h3>Aloo Pyaz Tikkad Thali</h3><p>A comforting regional combination.</p></div><div class="price">₹499*</div></div>
+    </div>
+    <div>
+      <div class="dish"><div><h3>Baajro Ka Pitara</h3><p>A signature-style menu highlight.</p></div><div class="price">₹499*</div></div>
+      <div class="dish"><div><h3>Malpua with Rabri</h3><p>A sweet finish to your meal.</p></div><div class="price">₹149*</div></div>
+      <div class="dish"><div><h3>Rasgulla Chaat</h3><p>A playful sweet-and-tangy treat.</p></div><div class="price">₹199*</div></div>
+    </div>
+  </div>
+  <p class="note">*Indicative demo prices only. Menu, availability, taxes and prices must be verified by the restaurant owner before this page goes live.</p>
+</section>
+<section id="gallery">
+  <div class="section-kicker">A little atmosphere</div>
+  <h2>Good food. Open skies.</h2>
+  <p class="intro">Replace these colour-block gallery placeholders with approved photographs of the restaurant, dishes and rooftop views.</p>
+  <div class="gallery">
+    <div class="tile"><span>Rooftop evenings</span></div><div class="tile"><span>Rajasthani flavours</span></div><div class="tile"><span>Gather around</span></div><div class="tile"><span>Made to be shared</span></div><div class="tile"><span>A view to remember</span></div>
+  </div>
+</section>
+<section class="visit" id="visit">
+  <div class="visit-grid">
+    <div>
+      <div class="section-kicker">Come find us</div>
+      <h2>Your table<br>with a view.</h2>
+      <div class="details">
+        <strong>Baajro by Oyster</strong><br>
+        Ana Sagar Circular Road, Ajmer,<br>Rajasthan, India<br><br>
+        <strong>Reservations & enquiries</strong><br>
+        Contact details to be confirmed by the restaurant.
+      </div>
+      <div class="actions"><a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Baajro+by+Oyster+Ajmer" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn" href="tel:+919828039391">Call restaurant*</a></div>
+      <p class="note">*Phone number shown in this demo should be verified with the owner before publishing.</p>
+    </div>
+    <div class="mapbox"><div><div class="section-kicker">Ajmer · Rajasthan</div><h3 style="font-weight:400;font-size:27px">By Ana Sagar Lake</h3><p>Tap below to open the restaurant location in Google Maps.</p><a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Baajro+by+Oyster+Ajmer" target="_blank" rel="noopener">Get directions</a></div></div>
+  </div>
+</section>
+<footer><div class="footbrand">BAAJRO <span style="color:#c7a76e">BY OYSTER</span></div><div class="footnote">A concept website demo created for presentation purposes. Restaurant details, photography, menu, prices, contact information and booking links require owner approval before launch.</div><div class="footnote">© <span id="year"></span> Baajro by Oyster · Demo concept</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body>
+</html>
